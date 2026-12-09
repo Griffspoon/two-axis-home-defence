@@ -1,0 +1,71 @@
+# ---- CAD temp / lock / backup files ----
+# SolidWorks lock files
+~$*
+*.SLDBAK
+*.swbak
+# FreeCAD
+*.FCStd1
+*.FCBak
+# Fusion 360 / Inventor
+*.f3d.bak
+OldVersions/
+# KiCad
+*-backups/
+*.lck
+fp-info-cache
+
+# ---- Simulation output (too large; keep screenshots instead) ----
+*.rst
+*.rth
+*.db
+*.cas
+*.dat.h5
+*.cas.h5
+*_files/dp0/
+
+# ---- MATLAB ----
+*.asv
+*.mex*
+slprj/
+
+# ---- Python / Jupyter ----
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---- Arduino / PlatformIO ----
+.pio/
+build/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.code-workspace
+
+# ---- Privacy: never commit runtime data, faces or receipts ----
+# App runtime data: config, event database, enrolled face templates
+src/turret/data/
+src/turret/data_demo/
+*.db-wal
+*.db-shm
+*.sqlite
+# Face and person-detector models (download them; see src/turret/models/README.md)
+*.onnx
+# Recordings and snapshots of people
+*.avi
+*.mp4
+# ...except the README demo video
+!docs/video/*.mp4
+*.mkv
+# Order receipts and invoices
+*receipt*
+*invoice*
+stage 1*.pdf
+
+# ---- Files queued for deletion (never commit) ----
+_to_delete/

@@ -1,0 +1,16 @@
+{
+  "name": "NanoDet-Plus m-1.5x 416 (OpenCV Zoo, float32, November 2022)",
+  "file": "object_detection_nanodet_2022nov.onnx",
+  "sha256": "4b82da9944b88577175ee23a459dce2e26e6e4be573def65b1055dc2d9720186",
+  "upstream_commit": "25f423d0e04c31a17254620e58febd7386da523b",
+  "source": "https://github.com/opencv/opencv_zoo/tree/25f423d0e04c31a17254620e58febd7386da523b/models/object_detection_nanodet",
+  "license": "Apache-2.0",
+  "license_file": "LICENSE-NanoDet.txt",
+  "input_size": 416,
+  "preprocessing": "Letterbox the full RGB frame with black padding, normalize each channel, then transpose to NCHW float32.",
+  "mean": [103.53, 116.28, 123.675],
+  "std": [57.375, 57.12, 58.395],
+  "person_class": 0,
+  "confidence": 0.35,
+  "nms_iou": 0.60
+}

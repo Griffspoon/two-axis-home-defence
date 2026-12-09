@@ -1,0 +1,34 @@
+part_no,assembly,description,qty,make_or_buy,material_or_vendor,vendor_part_no,link,unit_cost_usd,notes
+101,000,Bottom shaft,1,make,PLA (3D printed),,,,
+103,000,Bearing seat,1,make,PLA (3D printed),,,,
+104,000,"Tilt shaft, side opposite the bevel gear",1,make,PLA (3D printed),,,,
+105,000,Optical housing,1,make,PLA (3D printed),,,,
+106,000,Camera housing,1,make,PLA (3D printed),,,,
+107,000,Bearing cap,1,make,PLA (3D printed),,,,
+108,000,Bearing cap with Hall sensor mount,1,make,PLA (3D printed),,,,
+109,000,Laser mount,1,make,PLA (3D printed),,,,Laser removed from the design (Dec 2026); still in the Rev A model until the next update
+110,000,Tilt motor clamp left,1,make,PLA (3D printed),,,,
+111,000,Tilt motor clamp right,1,make,PLA (3D printed),,,,
+201,000,Pan ring gear 90T internal herringbone m1.25,1,make,PLA (3D printed),,,,Fixed in the base
+202,000,Pan pinion 15T herringbone m1.25,1,make,PLA (3D printed),,,,On the pan motor
+203,000,Tilt bevel gear 45T m1.25,1,make,PLA (3D printed),,,,On the tilt shaft
+204,000,Tilt bevel pinion 15T m1.25,1,make,PLA (3D printed),,,,On the tilt motor; check tooth roots (near undercut limit)
+901,000,Pancake NEMA 17 stepper 17 Ncm 1.0 A,2,buy,StepperOnline,17HE08-1004S,https://www.amazon.com/dp/B0B93PNYCP,10.50,One per axis
+902,000,Ball bearing 6804ZZ 20x32x7 shielded,2,buy,uxcell,6804ZZ,https://www.amazon.com/dp/B08H1RQQSV,3.37,Sold as a 2-pack ($6.74)
+903,000,Ball bearing 6806ZZ 30x42x7 shielded,2,buy,uxcell,6806ZZ,https://www.amazon.com/dp/B082PY8F6G,1.46,Sold as a 10-pack ($14.59)
+904,000,Hall effect switch A3144 TO-92,2,buy,EPLZON,A3144,,0.40,Sold as a 20-pack ($7.99); one per axis for homing
+905,000,Neodymium magnet 6 x 3 mm,2,buy,Generic,6x3 mm disc,,,One per axis for homing
+906,000,Laser module Class 2 <1 mW 650 nm 10.5 x 19 mm,1,buy,Quarton,VLM-650-01 LPT,https://www.amazon.com/dp/B00ZUMG552,21.99,Removed from the design (Dec 2026) and never driven by the software; still in the Rev A model until the next update. Don't buy for a new build
+907,000,"USB day/night camera 2MP OV2710 with IR LEDs and IR-cut, 38 x 38 mm",1,buy,Arducam (UCTRONICS),B0205,https://www.arducam.com/product/b0205-arducam-1080p-day-night-vision-usb-camera-module-for-computer-2mp-automatic-ir-cut-switching-all-day-image-usb2-0-webcam-board-with-ir-leds/,29.74,Discontinued by Arducam; B0506 is the replacement. Holes on a 34 mm square. Price paid Nov 2026
+908,000,Controller board SKR Mini E3 V3 (STM32G0B1 + 4x TMC2209),1,buy,BIGTREETECH,SKR Mini E3 V3.0,,35.19,Runs Marlin
+909,000,Raspberry Pi 5 (8 GB),1,buy,Raspberry Pi Ltd,Pi 5 8GB,,175.00,Stage 2 (standalone); Stage 1 runs on a PC. Price noted 2026-11-22; it varies widely with 2026 memory prices
+910,000,Socket head cap screw M2 (various lengths),TBD,buy,Hincell,"M2 x 4-25 mm kit, 12.9 steel",,,From a 1600-piece kit ($9.99). Quantities and lengths to be confirmed when added to the model
+911,000,Hex nut M2,TBD,buy,LuKaiSen,M2-M5 kit with nuts and washers,,,From an 860-piece M2-M5 kit ($8.48). Quantity to be confirmed
+912,000,Socket head cap screw M3,TBD,buy,LuKaiSen,M2-M5 kit with nuts and washers,,,Same kit as 911. Known uses: 6 hold the pan ring 201 (132 mm PCD); the motors have M3 holes on a 31 mm square. Quantities and lengths to be confirmed
+920,000,"Power supply 24 V 5 A (120 W) desktop, 5.5 x 2.1 mm plug",1,buy,BTF-LIGHTING,24V 5A adapter,,26.34,Not modelled. Feeds the controller in Stage 1 and everything in Stage 2
+921,000,"Panel-mount DC jack 5.5 x 2.1 mm, threaded",1,buy,lkelyonewy,,,1.37,Not modelled. Sold as an 8-pack ($10.99). Needs a 10.8 mm hole in the base
+922,000,"Rocker switch SPST, KCD1 2-pin, pre-wired",1,buy,DaierTek,KCD1,,0.64,"Not modelled. Sold as a 10-pack ($6.39). The listing rates it 12 V 20 A; S1 must be rated for at least 24 V DC and 5 A, so confirm the DC rating or use a switch that has it"
+923,000,"Silicone hook-up wire 22 AWG, 6 colours",1,buy,TUOFENG,,,15.99,Not modelled. Kit; harness lengths are set at assembly
+924,000,JST-XH 2.54 mm connector kit with crimper,1,buy,ELEAD TOOLS,,,23.74,Not modelled. Motor and Hall switch connectors (see drawings/README.md)
+925,000,Inline blade fuse holder with 3 A blade fuse (32 V DC),1,buy,[vendor TBD],,,,Not modelled. F1 between the panel jack and the main switch (drawings/README.md). Not yet bought
+926,000,Ceramic capacitor 100 nF,2,buy,[vendor TBD],,,,Not modelled. Across pins 1 and 2 at each Hall switch (drawings/README.md)

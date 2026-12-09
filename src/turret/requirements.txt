@@ -1,0 +1,11 @@
+# Dependencies for Windows and the Pi. Python 3.11 or newer (NumPy 2.3 needs 3.11).
+# Wheels only (no compiler needed): install with
+#   python -m pip install --only-binary=:all: -r requirements.txt
+# Then record the exact versions you got with:  python -m pip freeze > requirements.lock
+# tkinter ships with Python on Windows; on Raspberry Pi OS: sudo apt install python3-tk
+# The contrib build is required on OpenCV 5, which moved the HOG person detector there.
+# Do not install opencv-python alongside it (both provide "cv2").
+opencv-contrib-python>=4.10.0.84
+numpy>=2.3.2
+pyserial==3.5
+Pillow>=11.3.0

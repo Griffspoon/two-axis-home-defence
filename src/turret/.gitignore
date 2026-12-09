@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+data/
+data_demo/
+*.db
+*.db-wal
+*.db-shm

@@ -1,0 +1,9 @@
+{
+  "camera_id": null,
+  "width": 640,
+  "height": 480,
+  "rotation": 0,
+  "mirror": false,
+  "out_of_view_seconds": 1.0,
+  "lost_hold_seconds": 10.0
+}

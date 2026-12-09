@@ -1,0 +1,21 @@
+{
+  "_notes": "Paths are relative to this file. Doorway points are fractions of frame width/height (same as the app's calibration). t = seconds from the start of the clip for the first opposite-side observation; tolerance_s allows for labeling error.",
+  "clips": [
+    {
+      "video": "clips/day_walk_in_out.mp4",
+      "lighting": "day",
+      "rotation": 0,
+      "mirror": false,
+      "calibration": {"a": [0.42, 0.55], "b": [0.42, 0.95], "inside": [0.75, 0.80], "band_frac": 0.02},
+      "expected": [{"direction": "ENTER", "t": 3.2}, {"direction": "EXIT", "t": 11.8}],
+      "tolerance_s": 1.0
+    },
+    {
+      "video": "clips/ir_walk_past_endpoint.mp4",
+      "lighting": "infrared",
+      "calibration": {"a": [0.42, 0.55], "b": [0.42, 0.95], "inside": [0.75, 0.80]},
+      "expected": [],
+      "tolerance_s": 1.0
+    }
+  ]
+}

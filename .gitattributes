@@ -1,0 +1,31 @@
+# Store binary CAD files with Git LFS (run `git lfs install` once per machine).
+# Git can't diff these files, and storing them normally bloats the repo with
+# every save.
+*.SLDPRT filter=lfs diff=lfs merge=lfs -text lockable
+*.SLDASM filter=lfs diff=lfs merge=lfs -text lockable
+*.SLDDRW filter=lfs diff=lfs merge=lfs -text lockable
+*.sldprt filter=lfs diff=lfs merge=lfs -text lockable
+*.sldasm filter=lfs diff=lfs merge=lfs -text lockable
+*.slddrw filter=lfs diff=lfs merge=lfs -text lockable
+*.f3d    filter=lfs diff=lfs merge=lfs -text lockable
+*.f3z    filter=lfs diff=lfs merge=lfs -text lockable
+*.FCStd  filter=lfs diff=lfs merge=lfs -text lockable
+*.ipt    filter=lfs diff=lfs merge=lfs -text lockable
+*.iam    filter=lfs diff=lfs merge=lfs -text lockable
+
+# Large exports
+*.step filter=lfs diff=lfs merge=lfs -text
+*.stp  filter=lfs diff=lfs merge=lfs -text
+*.STEP filter=lfs diff=lfs merge=lfs -text
+*.zip  filter=lfs diff=lfs merge=lfs -text
+
+# STLs are usually small, so they stay in normal Git where GitHub can preview
+# them. If yours get large (>~20 MB), move them into LFS too.
+# Marked -text so Git never rewrites line endings in ASCII STLs.
+*.stl -text
+*.STL -text
+
+# Images / docs
+*.png binary
+*.jpg binary
+*.pdf binary

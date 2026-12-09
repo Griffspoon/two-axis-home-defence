@@ -1,0 +1,175 @@
+{
+  "_notes": [
+    "Copy of every setting with its default. Values left null block the feature that needs them.",
+    "Angles are degrees measured from each axis's Hall reference edge. Marlin must be configured so",
+    "1 'mm' on X (pan) and Y (tilt) equals 1 degree of camera rotation: see docs/MARLIN_SETUP.md.",
+    "camera.device: Windows -> camera index (0, 1, ...); Pi -> /dev/v4l/by-id/usb-...-video-index0.",
+    "controller.port: Windows -> COMx; Pi -> /dev/serial/by-id/usb-...; SIM -> built-in simulator.",
+    "Set homing_commissioned to true only after the start region and homing path were verified;",
+    "then a cold start with both devices present references both axes and goes to center.",
+    "follow: hfov_deg is the lens's horizontal field of view (measure it, see docs/COMMISSIONING.md); flip pan_dir / tilt_dir to -1 if the head turns away from the face."
+  ],
+  "camera": {
+    "device": null,
+    "backend": "auto",
+    "expected_name": null,
+    "width": 1280,
+    "height": 720,
+    "fourcc": "MJPG",
+    "fps": 30,
+    "rotation": 0,
+    "mirror": false,
+    "stale_after_s": 1.0,
+    "settle_s": 0.5,
+    "reopen_interval_s": 2.0,
+    "replay_mode": "realtime"
+  },
+  "controller": {
+    "port": null,
+    "baud": 115200,
+    "response_timeout_s": 2.0,
+    "boot_wait_s": 6.0,
+    "startup_gcode": [
+      "M211 S0",
+      "M84 S0",
+      "M121",
+      "G90"
+    ],
+    "hall_poll_s": 0.5
+  },
+  "axes": {
+    "pan": {
+      "letter": "X",
+      "endstop": "x_min",
+      "active_text": "TRIGGERED",
+      "min_deg": null,
+      "max_deg": null,
+      "homing": {
+        "search_dir": null,
+        "max_search_deg": null,
+        "timeout_s": null,
+        "release_allowance_deg": null,
+        "coarse_step_deg": 1.0,
+        "fine_step_deg": 0.2,
+        "backoff_deg": 3.0,
+        "search_speed_deg_s": 15.0,
+        "fine_speed_deg_s": 4.0,
+        "reference_deg": 0.0
+      }
+    },
+    "tilt": {
+      "letter": "Y",
+      "endstop": "y_min",
+      "active_text": "TRIGGERED",
+      "min_deg": null,
+      "max_deg": null,
+      "homing": {
+        "search_dir": null,
+        "max_search_deg": null,
+        "timeout_s": null,
+        "release_allowance_deg": null,
+        "coarse_step_deg": 1.0,
+        "fine_step_deg": 0.2,
+        "backoff_deg": 3.0,
+        "search_speed_deg_s": 10.0,
+        "fine_speed_deg_s": 3.0,
+        "reference_deg": 0.0
+      }
+    }
+  },
+  "homing_commissioned": false,
+  "motion": {
+    "goto_speed_deg_s": 30.0,
+    "stop_confirm_timeout_s": 3.0,
+    "position_tolerance_deg": 0.3,
+    "move_timeout_margin_s": 5.0,
+    "max_segment_deg": 10.0,
+    "homing_order": [
+      "tilt",
+      "pan"
+    ],
+    "use_quickstop": false
+  },
+  "jog": {
+    "speeds_deg_s": [
+      5.0,
+      15.0
+    ],
+    "step_sizes_deg": [
+      1.0,
+      5.0
+    ],
+    "step_speed_deg_s": 10.0,
+    "segment_s": 0.2,
+    "heartbeat_timeout_s": 0.3,
+    "measured_stop_deg": {}
+  },
+  "detector": {
+    "manifest": "models/model_manifest.json",
+    "detect_width": 640
+  },
+  "tracking": {
+    "high_thresh": 0.5,
+    "low_thresh": 0.15,
+    "match_iou": 0.3,
+    "low_match_iou": 0.5,
+    "max_age_s": 1.0,
+    "min_hits": 2,
+    "ambiguity_iou": 0.3,
+    "ambiguity_margin": 0.1,
+    "overlap_iou": 0.4
+  },
+  "doorway": {
+    "band_frac": 0.02,
+    "confirm_frames": 2,
+    "gap_s": 0.5
+  },
+  "presence": {
+    "confirm_frames": 2,
+    "loss_s": 0.5
+  },
+  "view_check": {
+    "auto_enabled": false,
+    "min_inliers": 40,
+    "max_shift_frac": 0.01,
+    "max_rotation_deg": 0.5,
+    "max_scale_change": 0.01
+  },
+  "ir_switch": {
+    "brightness_jump": 0.25
+  },
+  "recognition": {
+    "enabled": false,
+    "similarity_threshold": 0.363,
+    "min_votes": 3,
+    "night_validated": false,
+    "every_n_frames": 3
+  },
+  "clock": {
+    "min_valid_year": 2025,
+    "jump_threshold_s": 2.0
+  },
+  "observation": {
+    "resume_after_video_recovery": false
+  },
+  "follow": {
+    "hfov_deg": 66.0,
+    "vfov_deg": null,
+    "pan_dir": 1,
+    "tilt_dir": 1,
+    "gain": 0.7,
+    "deadband_deg": 1.5,
+    "max_step_deg": 20.0,
+    "speed_deg_s": 60.0,
+    "settle_s": 0.12,
+    "lost_s": 2.0,
+    "use_body_fallback": true,
+    "limit_margin_deg": 0.5
+  },
+  "coverage": {
+    "checkpoint_s": 10.0
+  },
+  "debug": {
+    "fail_event_writes": 0
+  }
+}
